@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35626754/README.md)
+[README.md](https://github.com/user-attachments/files/35681970/README.md)
 # Abolfazl Alizadeh
 
 **B.Sc. in Electrical Engineering (Telecommunications)** — *Ferdowsi University of Mashhad (GPA: 17.21/20.00)*  
@@ -18,7 +18,7 @@ I design, simulate, and prototype optical and wireless communication systems fro
 ---
 
 ### Featured Repositories
-1. **[Coexistence-UWB-Cellular](https://github.com/abal313/Coexistence-UWB-Cellular)** — 32-module system-level Monte Carlo MATLAB simulator evaluating 8 GHz IMT-2030 (6G) downlink interference on UWB Channel 9 across a 19-site (57-sector) 3GPP TR 38.901 Urban Macro network with 384-element 3D AAS beamforming.
+1. **[Coexistence-UWB-Cellular](https://github.com/abal313/Coexistence-UWB-Cellular)** — System-level Monte Carlo MATLAB simulation showcase evaluating 8 GHz IMT-2030 (6G) downlink interference on UWB Channel 9 across a 19-site (57-sector) 3GPP TR 38.901 Urban Macro network with 384-element 3D AAS beamforming.
 2. **[STM32-LiFi-VLC-Optical-Transceiver](https://github.com/abal313/STM32-LiFi-VLC-Optical-Transceiver)** — End-to-end file-agnostic Li-Fi/VLC optical wireless telemetry transceiver using an OPA857 TIA analog front-end, STM32F1xx C firmware (differential ADC calibration & timer-interrupt CDR), and a Python Stop-and-Wait ARQ host suite.
 3. **[NLSE-Optical-Pulse-Propagation-SSFM](https://github.com/abal313/NLSE-Optical-Pulse-Propagation-SSFM)** — 3rd-order accurate Symmetric Split-Step Fourier Method (SSFM) solver in MATLAB for picosecond optical pulse propagation, GVD, Kerr self-phase modulation (SPM), and soliton dynamics at 1550 nm.
 4. **[RF-Waveguide-Antenna-Design-HFSS](https://github.com/abal313/RF-Waveguide-Antenna-Design-HFSS)** — Full-wave 3D electromagnetic simulations in Ansys HFSS: X-band conical horn antenna (10.22 dBi gain, S11 < -34 dB), septum-matched T-junction waveguide power divider (S11 = -32 dB), and 1–3 GHz small torus loop antenna.
