@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35681970/README.md)
+[README.md](https://github.com/user-attachments/files/35683241/README.md)
 # Abolfazl Alizadeh
 
 **B.Sc. in Electrical Engineering (Telecommunications)** — *Ferdowsi University of Mashhad (GPA: 17.21/20.00)*  
